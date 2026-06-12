@@ -6,13 +6,13 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Caio Fit">
+<meta name="apple-mobile-web-app-title" content="Fit">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#FAFAF7" media="(prefers-color-scheme: light)">
-<title>Caio · Fitness Companion</title>
+<title>Fitness Companion</title>
 
-<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Caio%20Fitness%22%2C%22short_name%22%3A%22Caio%20Fit%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23000000%22%2C%22theme_color%22%3A%22%234d7cfe%22%2C%22start_url%22%3A%22.%22%7D">
-<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234d7cfe'/%3E%3Cstop offset='1' stop-color='%23a855f7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' rx='42' fill='url(%23g)'/%3E%3Ctext x='90' y='120' font-family='system-ui,sans-serif' font-size='82' font-weight='800' fill='white' text-anchor='middle'%3ECA%3C/text%3E%3C/svg%3E">
+<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%22Fitness%20Companion%22%2C%22short_name%22%3A%22Fit%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23000000%22%2C%22theme_color%22%3A%22%234d7cfe%22%2C%22start_url%22%3A%22.%22%7D">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234d7cfe'/%3E%3Cstop offset='1' stop-color='%23a855f7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='180' height='180' rx='42' fill='url(%23g)'/%3E%3Ctext x='90' y='120' font-family='system-ui,sans-serif' font-size='82' font-weight='800' fill='white' text-anchor='middle'%3EC%3C/text%3E%3C/svg%3E">
 
 <style>
 /* ============================================================
@@ -267,7 +267,7 @@ input:focus{ outline:none; border-color:var(--blue); box-shadow:0 0 0 3px var(--
 <body>
 
 <div id="boot" style="padding:48px 24px;text-align:center;font-family:-apple-system,system-ui,sans-serif;color:#9fb0c9;line-height:1.6">
-  <div style="font-size:34px;font-weight:800;background:linear-gradient(135deg,#4d7cfe,#a855f7);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">Caio Fit</div>
+  <div style="font-size:34px;font-weight:800;background:linear-gradient(135deg,#4d7cfe,#a855f7);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">Fitness Companion</div>
   <p style="margin-top:14px">Loading…</p>
   <p style="margin-top:10px;font-size:14px;color:#647189">If this message stays, open the file in <b style="color:#9fb0c9">Safari</b> (tap the Share icon &rarr; <b style="color:#9fb0c9">Open in Safari</b>), not the file preview.</p>
 </div>
@@ -282,7 +282,7 @@ input:focus{ outline:none; border-color:var(--blue); box-shadow:0 0 0 3px var(--
 </div>
 
 <nav class="nav" id="nav">
-  <div class="nav-brand"><div class="avatar">CA</div><b>Caio Fit</b></div>
+  <div class="nav-brand"><div class="avatar">C</div><b>Fit</b></div>
 </nav>
 
 <script>
@@ -608,7 +608,7 @@ function renderCardio(){
 function renderProfile(){
   var w=curWeek(),data=bodycompData(),last=data[data.length-1],ffmi=computeFFMI(last.muscle,1.62);
   var h='<div class="page-head"><h1>Profile</h1></div><div class="wrap"><div class="grid">';
-  h+='<div class="card c12"><div style="display:flex;gap:14px;align-items:center"><div class="avatar">CA</div><div><div style="font-size:19px;font-weight:850">Caio de Alcantara</div><div class="note muted">21 years &middot; 162cm &middot; Intermediate</div></div></div><div class="stat-grid sg4" style="margin-top:16px">'+statBox(last.weight.toFixed(1)+"kg","Weight","")+statBox(last.fatpct.toFixed(1)+"%","Body fat","")+statBox("63-65kg","Target","")+statBox(ffmi.toFixed(1),"FFMI","")+'</div></div>';
+  h+='<div class="card c12"><div style="display:flex;gap:14px;align-items:center"><div class="avatar">C</div><div><div style="font-size:19px;font-weight:850">Caio</div><div class="note muted">21 years &middot; 162cm &middot; Intermediate</div></div></div><div class="stat-grid sg4" style="margin-top:16px">'+statBox(last.weight.toFixed(1)+"kg","Weight","")+statBox(last.fatpct.toFixed(1)+"%","Body fat","")+statBox("63-65kg","Target","")+statBox(ffmi.toFixed(1),"FFMI","")+'</div></div>';
   h+='<div class="card c12"><div class="row-between"><div class="card-title">Body composition</div><button class="btn ghost" data-addmeas style="padding:8px 13px;font-size:12px;min-height:0">+ Add measurement</button></div><canvas id="bcChart" height="240" style="width:100%;display:block"></canvas><div id="chartLegend" style="display:flex;gap:16px;justify-content:center;margin-top:12px;flex-wrap:wrap"></div><div id="chartTip" class="note muted" style="text-align:center;font-size:12px;margin-top:6px">Tap a point for details.</div></div>';
   h+='<div class="card purple-l c6"><div class="card-title">Circumference progress</div>';
   CIRC.forEach(function(c){ var diff=(c.cur-c.start).toFixed(1); h+='<div class="row-between" style="padding:9px 0;border-bottom:1px solid var(--border)"><span style="font-weight:650;font-size:14px">'+c.name+'</span><span class="num">'+c.start+' &rarr; <b>'+c.cur+'cm</b> <span class="up" style="font-size:12px">+'+diff+'</span></span></div>'; });
@@ -617,7 +617,7 @@ function renderProfile(){
   for(var i=1;i<=12;i++){ h+='<div class="tl-wk '+(i===w?'cur':isDeload(i)?'deload':'')+'">'+i+'</div>'; }
   h+='</div><div class="chiprow"><span class="chip hot">Current</span><span class="chip" style="color:var(--amber)">Deload</span></div></div>';
   h+='<div class="card green-l c6"><div class="card-title">Macro targets</div><div class="note">Protein: 130g/day (2.0g/kg, optimal to 65kg)<br>Carbs: ~260g training / ~220g rest<br>Calories: ~2,400 training / ~2,100 rest<br>Water: 2.5-3L &middot; Creatine: 5g with breakfast</div></div>';
-  h+='<div class="card c6"><div class="card-title">Nutritionist</div><div class="note">Marco Tulio Rodrigues — this framework complements his plan.</div></div>';
+  h+='<div class="card c6"><div class="card-title">Nutritionist</div><div class="note">Marco Tulio — this framework complements his plan.</div></div>';
   h+='<div class="card amber-l c12"><div class="card-title">Sleep &amp; recovery</div><div class="note">Current: 6-7h. Target: 7.5-8h. If sleep drops below 6h, reduce 1 set per exercise rather than skipping. Sleep is the highest-ROI change available.</div></div>';
   h+='<div class="card c12"><div class="card-title">Settings</div><div class="row-between" style="margin-bottom:14px"><span style="font-weight:650">Dark "tech" theme</span><div class="toggle '+(DB.get("theme","dark")==="dark"?"on":"")+'" id="themeToggle"></div></div><div style="display:flex;gap:9px;flex-wrap:wrap"><button class="btn ghost" data-export>Export backup</button><button class="btn ghost" data-import>Import backup</button><button class="btn ghost" data-resetweek>Reset week</button></div><div class="note muted" style="font-size:12px;margin-top:12px">Data is stored only on this device. Export regularly to keep a backup.</div><input type="file" id="importFile" accept="application/json" style="display:none"></div>';
   h+='</div></div>'; return h;

@@ -1,5 +1,5 @@
 /* build.js — bundles the multi-file app into one self-contained
-   caio-fit.html for phone use (AirDrop/email, open in Safari, works offline).
+   fit.html for phone use (AirDrop/email, open in Safari, works offline).
    Run:  node build.js   */
 const fs = require('fs');
 
@@ -15,5 +15,5 @@ let out = html
     '<script>\n' + data + '\n' + app + '\n</script>'
   );
 
-fs.writeFileSync('caio-fit.html', out);
-console.log('Built caio-fit.html (' + Math.round(out.length / 1024) + ' KB) — single self-contained file.');
+fs.writeFileSync('fit.html', out);
+console.log('Built fit.html (' + Math.round(out.length / 1024) + ' KB) — single self-contained file.');
