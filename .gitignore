@@ -1,0 +1,8 @@
+# Personal source documents — never publish these
+input/
+
+# temp / build scratch
+_check.js
+_c.js
+node_modules/
+.DS_Store
